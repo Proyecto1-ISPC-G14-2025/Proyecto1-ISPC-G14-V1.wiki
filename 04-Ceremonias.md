@@ -8,6 +8,14 @@ Creé el repositorio en GitHub y configuré los permisos para todo el equipo.
 
 Hoy planeo terminar de organizar la estructura inicial de carpetas.
 
+Cree la estructura de la wiki con informacion en sus paginas segun lo que se solicito realizar para este Sprint.
+
+Cree el tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
+
+Arme el documento IEEE 830 del proyecto.
+
+Cree el Readme del repositorio principal.
+
 Bloqueos:
 
 Ningún bloqueo por el momento.
