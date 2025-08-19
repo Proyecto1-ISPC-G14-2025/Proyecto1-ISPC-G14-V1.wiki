@@ -46,7 +46,7 @@ Bloqueos:
 
 
 
-### **Miembro 1:** Ivo Konstantinow
+### **Miembro 5:** Ivo Konstantinow
 
 
 Qué hizo/planea hacer:
