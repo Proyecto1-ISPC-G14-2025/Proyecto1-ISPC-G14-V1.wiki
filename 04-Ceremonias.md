@@ -61,4 +61,4 @@ Qué hizo/planea hacer:
 
 Bloqueos: 
 
-# Resumen de Daily Stand-up - Sprint 1
+# Resumen de Daily Stand-up - Sprint 1 (en construccion)
