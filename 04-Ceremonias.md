@@ -63,4 +63,14 @@ Qué hizo/planea hacer:
 
 Bloqueos: 
 
+# Resumen de Sprint Review 0
+
+Nota: (agregar link del video y tambien en el foro)
+
+# Resumen de Sprint Retrospectiva 0
+
+Nota: Devolucion del trabajo de la docente.
+
+<br/>
+
 # Resumen de Daily Stand-up - Sprint 1 (en construccion)
