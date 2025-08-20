@@ -4,7 +4,7 @@
 
 Qué hizo/planea hacer:
 
-Creé el repositorio en GitHub y configuré los permisos para todo el equipo.
+Creé el repositorio en GitHub plus la Organizacion y configuré los permisos para todo el equipo.
 
 Hoy planeo terminar de organizar la estructura inicial de carpetas.
 
@@ -15,6 +15,8 @@ Cree el tablero de proyecto Kanban con las tareas y asignaciones para cada integ
 Arme el documento IEEE 830 del proyecto.
 
 Cree el Readme del repositorio principal.
+
+Cree el Readme de la Organizacion.
 
 Bloqueos:
 
