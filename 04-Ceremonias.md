@@ -10,11 +10,11 @@ Creé el repositorio en GitHub y la Organizacion posteriormente configuré los p
 
 Creé la estructura de la wiki segun lo que se solicito realizar para este Sprint.
 
-Creé l tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
+Creé tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
 
 Armé el documento IEEE 830 del proyecto.
 
-Creé el Readme de la Organizacion y repositorio
+Creé el Readme de la Organizacion.
 
 Bloqueos:
 
