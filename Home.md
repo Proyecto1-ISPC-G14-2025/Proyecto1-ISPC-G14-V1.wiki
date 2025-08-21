@@ -4,6 +4,8 @@
 |---------------|----------------|
 | [Team](./01-Team)        | Descripción del grupo, repositorios, mail actualizados |
 | [Sprint 0](./02-Sprint0) | Resumen de lo realizado en el Sprint 0 |
-| [Sprint 1](./03-Sprint1) | Resumen de lo realizado en el Sprint 1 |
-| [Ceremonias](./04-Ceremonias) | Registro de Ceremonias de los Sprint 0 y 1 |
+| [Sprint 0](./03-Sprint0) | Documento IEE830 |
+| [Sprint 1](./04-Sprint1) | Resumen de lo realizado en el Sprint 1 |
+| [Ceremonias](./05-Ceremonias) | Registro de Ceremonias de los Sprint 0 y 1 |
+
 
