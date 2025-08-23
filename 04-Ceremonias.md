@@ -6,15 +6,15 @@ Qué hizo/planea hacer:
 
 Realicé el registro del grupo de trabajo en el formulario de integrantes.
 
-Creé el repositorio en GitHub y la Organizacion posteriormente configuré los permisos para todo el equipo.
+Creé el repositorio en GitHub y la Organización posteriormente configuré los permisos para todo el equipo.
 
-Creé la estructura de la wiki segun lo que se solicito realizar para este Sprint.
+Creé la estructura de la wiki según lo que se solicito realizar para este Sprint.
 
 Creé tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
 
 Armé el documento IEEE 830 del proyecto.
 
-Creé el Readme de la Organizacion.
+Creé el Readme de la Organización.
 
 Bloqueos:
 
@@ -35,13 +35,15 @@ Bloqueos:
 ### **Miembro 3:** Cesar Ramiro Ruggieri
 
 Qué hizo/planea hacer:
-
-
-
-
+Clone el repositorio remoto en el local.
+Revise tareas asignadas.
+Elimine al integrante nro. 5 de la wiki.
+Complete mi tarea asignada.
+Pienso actualizar información del archivo "IEEE830".
+Actualizar la wiki.
 
 Bloqueos:
-
+Ninguno
 
 
 ### **Miembro 4:** Ivan Massimino
@@ -54,23 +56,15 @@ Bloqueos:
 
 
 
-### **Miembro 5:** Ivo Konstantinow
-
-
-Qué hizo/planea hacer:
-
-
-
-Bloqueos: 
 
 # Resumen de Sprint Review 0
 
-Nota: (agregar link del video y tambien en el foro)
+Nota: (agregar link del video y también en el foro)
 
 # Resumen de Sprint Retrospectiva 0
 
-Nota: Devolucion del trabajo de la docente.
+Nota: Devolución del trabajo de la docente.
 
 <br/>
 
-# Resumen de Daily Stand-up - Sprint 1 (en construccion)
+# Resumen de Daily Stand-up - Sprint 1 (en construcción)
