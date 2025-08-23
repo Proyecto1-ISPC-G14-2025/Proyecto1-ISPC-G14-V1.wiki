@@ -25,10 +25,25 @@ Ningún bloqueo por el momento.
 
 Qué hizo/planea hacer:
 
+Qué hizo/planea hacer: 
+
+Clone el repositorio local.
+
+Revise tareas asignadas.
+
+Elimine a Ivo de la wiki.
+
+Complete tareas asignadas.
+
+Pienso actualizar información del archivo IEE830.
+
+Actualizar la Wiki.
+
 
 
 Bloqueos:
 
+Ninguno por ahora
 
 
 
