@@ -49,12 +49,14 @@ Ninguno
 ### **Miembro 4:** Ivan Massimino
 
 Qué hizo/planea hacer:
-
-
+* Cloné el repositorio en local.
+* Creé mi rama de trabajo individual.
+* Revisé y completé las tareas asignadas.
+* Planifico actualizar la información del archivo IEEE830.
+* Actualizaré la wiki con los cambios correspondientes.
 
 Bloqueos: 
-
-
+Ninguno.
 
 
 # Resumen de Sprint Review 0
