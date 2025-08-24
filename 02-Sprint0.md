@@ -33,4 +33,5 @@ Estas tareas se asignaron en función de la experiencia previa de cada miembro y
 1. Asignación de TK 
 1. Creacion de estructura de Wiki
 1. Registro de ceremonias
+1. Realizacion de video grupal para Sprint 0
 
