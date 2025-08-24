@@ -1,1 +1,1 @@
-[Inventario Farmacia FarmaStock]
+****Sistema de Gestion de Stock de medicamentos - FarmaStock
