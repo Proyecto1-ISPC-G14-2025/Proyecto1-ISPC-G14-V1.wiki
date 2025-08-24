@@ -4,17 +4,21 @@
 
 Qué hizo/planea hacer:
 
-Realicé el registro del grupo de trabajo en el formulario de integrantes.
+* Realicé el registro del grupo de trabajo en el formulario de integrantes.
 
-Creé el repositorio en GitHub y la Organización posteriormente configuré los permisos para todo el equipo.
+* Creé el repositorio en GitHub y la Organización posteriormente configuré los permisos para todo el equipo.
 
-Creé la estructura de la wiki según lo que se solicito realizar para este Sprint.
+* Creé la estructura de la wiki según lo que se solicito realizar para este Sprint.
 
-Creé tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
+* Creé tablero de proyecto Kanban con las tareas y asignaciones para cada integrante del grupo.
 
-Armé el documento IEEE 830 del proyecto.
+* Armé el documento IEEE 830 del proyecto.
 
-Creé el Readme de la Organización.
+* Creé el Readme de la Organización.
+
+* Realice la baja de un integrante del proyecto y tareas asignadas.
+
+* Participe en el Video Grupal del Sprint.
 
 Bloqueos:
 
@@ -23,52 +27,62 @@ Ningún bloqueo por el momento.
 
 ### **Miembro 2:** Juan Ignacio Alonso
 
-Qué hizo/planea hacer:
-
 Qué hizo/planea hacer: 
 
-Clone el repositorio local.
+* Clone el repositorio local.
 
-Revise tareas asignadas.
+* Revise tareas asignadas.
 
-Elimine a Ivo de la wiki.
+* Elimine a Ivo de la wiki.
 
-Complete tareas asignadas.
+* Complete tareas asignadas.
 
-Pienso actualizar información del archivo IEE830.
+* Pienso actualizar información del archivo IEE830.
 
-Actualizar la Wiki.
+* Actualice la Wiki.
 
+* Participe en el Video Grupal del Sprint.
 
 
 Bloqueos:
 
 Ninguno por ahora
 
-
-
 ### **Miembro 3:** Cesar Ramiro Ruggieri
 
 Qué hizo/planea hacer:
-Clone el repositorio remoto en el local.
-Revise tareas asignadas.
-Elimine al integrante nro. 5 de la wiki.
-Complete mi tarea asignada.
-Pienso actualizar información del archivo "IEEE830".
-Actualizar la wiki.
+
+* Clone el repositorio remoto en el local.
+
+* Revise tareas asignadas.
+
+* Elimine al integrante nro. 5 de la wiki.
+
+* Complete mi tarea asignada.
+
+* Pienso actualizar información del archivo "IEEE830".
+
+* Actualizar la wiki.
+
+* Participe en el Video Grupal del Sprint.
 
 Bloqueos:
 Ninguno
-
 
 ### **Miembro 4:** Ivan Massimino
 
 Qué hizo/planea hacer:
 * Cloné el repositorio en local.
+
 * Creé mi rama de trabajo individual.
+
 * Revisé y completé las tareas asignadas.
+
 * Planifico actualizar la información del archivo IEEE830.
+
 * Actualizaré la wiki con los cambios correspondientes.
+
+* Realicé el guion y edicion del Video Grupal del Sprint 0,
 
 Bloqueos: 
 Ninguno.
