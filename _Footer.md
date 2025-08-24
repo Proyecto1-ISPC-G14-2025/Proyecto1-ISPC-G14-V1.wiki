@@ -1,1 +1,1 @@
-**** Sistema de Gestion de Stock de medicamentos - FarmaStock
+Sistema de Gestion de Stock de medicamentos - FarmaStock
