@@ -76,7 +76,7 @@ Ninguno.
 
 # Resumen de Sprint Review 0
 
-Nota: (agregar link del video y también en el foro)
+[Video Grupal de Sprint:](https://drive.google.com/file/d/1Gv00J71bLrSRQaqskEEb6nr7iT3prykH/view?usp=sharing&t=306)
 
 # Resumen de Sprint Retrospectiva 0
 
