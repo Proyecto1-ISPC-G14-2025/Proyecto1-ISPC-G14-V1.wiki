@@ -115,8 +115,11 @@ Actualice el documento IEEE 830 del proyecto.
 
 Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
 
-Se rompio la rama "ncalmucci" mientras intentaba subir el codigo del aplicativo a la carpeta Backend razon por la 
-cual tuve que crear la rama nueva "calmuccin" para poder actualizar la misma y tuve que clonar nuevamente el proyecto.
+Se rompio la rama "ncalmucci" mientras intentaba subir el codigo del aplicativo realizado segun la consigna del modulo 
+de Fullstack a la carpeta Backend razon por la cual tuve que crear la rama nueva "calmuccin" para poder actualizar 
+la misma y tuve que clonar nuevamente el proyecto.
+
+Desarrollo el codigo del aplicativo por consola para el modulo de Fullstack.
 
 Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
 
@@ -153,6 +156,16 @@ Bloqueos: Ninguno.
 
 # Resumen de Sprint Review 1
 
+Se nos dificulto en principio poder comprender y organizar el trabajo grupal para este sprint 1, debido a que la consigna
+correspondiente no era clara en cuanto a lo que debiamos hacer y cual era su fecha de entrega.
+Sin embargo teniendo presentado el Sprint 1 para el modulo de Fullstack nos ha sido util para armar la presentacion 
+del sprint 1 para proyecto integrador en tiempo record.
+Se nos hizo notar que el nombre del grupo no podia ser Grupo 14 lo que genero la confusion ante el reclamo de un compañero en 
+nuestro foro de trabajo. El nombre de Grupo 14 sistema de gestion de inventario lo tomamos en la primera etapa, fue informado en 
+el foro grupal en el segundo cuatrimestre con el detalle de los integrantes del grupo, no nos referimos al nro de orden que tenemos
+actualmente en el grupo y corregirlo a esta altura de la cursada y el final del cuatrimestre es tener que armar un nuevo foro y 
+un repositorio de cero para tener todo bajo el mismo nombre. Se consulto esta situacion en el foro pero no recibimos al dia de la 
+fecha una respuesta clarificando la situacion por parte de la docente. 
 
 
 # Resumen de Sprint Retrospectiva 1
