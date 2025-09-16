@@ -107,6 +107,8 @@ Nota: Devolución del trabajo de la docente.
 
 * Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
 
+* Cargue Tk de acuerdo a las "US" correspondientes al desarrollo del producto Farmastock.
+
 * Realice asignaciones de US para cada integrante del grupo.
 
 *  Complete mis asignaciones.
