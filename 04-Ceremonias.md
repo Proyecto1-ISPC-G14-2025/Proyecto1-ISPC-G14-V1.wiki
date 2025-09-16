@@ -98,4 +98,48 @@ Nota: Devolución del trabajo de la docente.
 
 <br/>
 
-# Resumen de Daily Stand-up - Sprint 1 (en construcción)
+# Resumen de Daily Stand-up - Sprint 1 
+
+Miembro 1: Nicolas Elias Calmucci
+Qué hizo/planea hacer:
+
+Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
+
+Realice asignaciones de US para cada integrante del grupo.
+
+Actualice el documento IEEE 830 del proyecto.
+
+Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
+
+Se rompio la rama ncalmucci mientras intentaba subir el codigo del aplicativo a la carpeta Backend razon por la 
+cual tuve que crear la rama nueva calmuccin para poder actualizar la misma y tuve que clonar nuevamente el proyecto.
+
+Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
+
+Actualice US y TK bajo mi asignacion.
+
+
+Bloqueos:
+
+Ningún bloqueo por el momento.
+
+Miembro 2: Juan Ignacio Alonso
+Qué hizo/planea hacer:
+
+
+Bloqueos:
+
+Ninguno por ahora
+
+Miembro 3: Cesar Ramiro Ruggieri
+Qué hizo/planea hacer:
+
+
+
+Bloqueos: Ninguno
+
+Miembro 4: Ivan Massimino
+Qué hizo/planea hacer:
+
+
+Bloqueos: Ninguno.
