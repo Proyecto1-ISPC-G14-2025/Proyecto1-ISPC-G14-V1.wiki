@@ -103,29 +103,29 @@ Nota: Devolución del trabajo de la docente.
 
 ### **Miembro 1:** Nicolas Elias Calmucci 
 
-Qué hizo/planea hacer:
+* Qué hizo/planea hacer:
 
-Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
+* Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
 
-Realice asignaciones de US para cada integrante del grupo.
+* Realice asignaciones de US para cada integrante del grupo.
 
-Complete mis asignaciones.
+1. Complete mis asignaciones.
 
-Actualice el documento IEEE 830 del proyecto.
+1. Actualice el documento IEEE 830 del proyecto.
 
-Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
+* Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
 
-Se rompio la rama "ncalmucci" mientras intentaba subir el codigo del aplicativo realizado segun la consigna del modulo 
+* Se rompio la rama "ncalmucci" mientras intentaba subir el codigo del aplicativo realizado segun la consigna del modulo 
 de Fullstack a la carpeta Backend razon por la cual tuve que crear la rama nueva "calmuccin" para poder actualizar 
 la misma y tuve que clonar nuevamente el proyecto.
 
-Desarrollo el codigo del aplicativo por consola para el modulo de Fullstack.
+* Desarrollo el codigo del aplicativo por consola para el modulo de Fullstack.
 
-Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
+* Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
 
-Actualice US y TK bajo mi asignacion.
+* Actualice US y TK bajo mi asignacion.Agregue los diagramas que faltaron en el Sprint 0
 
-Realice la entrega del Sprint 1 en el foro de seguimiento grupal.
+* Realice la entrega del Sprint 1 en el foro de seguimiento grupal.
 
 
 Bloqueos:
