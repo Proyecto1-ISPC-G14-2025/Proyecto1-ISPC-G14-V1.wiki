@@ -76,3 +76,7 @@ CREATE TABLE IF NOT EXISTS user_roles (
 conexion.commit()
 cursor.close()
 conexion.close()
+
+## Network repositorio de Github
+
+<img width="1170" height="694" alt="image" src="https://github.com/user-attachments/assets/d7c6a52d-aa32-4d26-ad02-e78ce8178ea3" />
