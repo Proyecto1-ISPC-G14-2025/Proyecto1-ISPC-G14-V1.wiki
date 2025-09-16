@@ -113,8 +113,8 @@ Actualice el documento IEEE 830 del proyecto.
 
 Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
 
-Se rompio la rama ncalmucci mientras intentaba subir el codigo del aplicativo a la carpeta Backend razon por la 
-cual tuve que crear la rama nueva calmuccin para poder actualizar la misma y tuve que clonar nuevamente el proyecto.
+Se rompio la rama "ncalmucci" mientras intentaba subir el codigo del aplicativo a la carpeta Backend razon por la 
+cual tuve que crear la rama nueva "calmuccin" para poder actualizar la misma y tuve que clonar nuevamente el proyecto.
 
 Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
 
