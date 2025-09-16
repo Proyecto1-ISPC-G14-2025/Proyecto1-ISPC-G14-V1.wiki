@@ -109,9 +109,9 @@ Nota: Devolución del trabajo de la docente.
 
 * Realice asignaciones de US para cada integrante del grupo.
 
-1. Complete mis asignaciones.
+*  Complete mis asignaciones.
 
-1. Actualice el documento IEEE 830 del proyecto.
+*  Actualice el documento IEEE 830 del proyecto.
 
 * Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
 
