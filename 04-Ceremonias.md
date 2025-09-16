@@ -163,7 +163,7 @@ del sprint 1 para proyecto integrador en tiempo record.
 Se nos hizo notar que el nombre del grupo no podia ser Grupo 14 lo que genero la confusion ante el reclamo de un compañero en 
 nuestro foro de trabajo. El nombre de Grupo 14 sistemas de gestion de inventario medicos lo tomamos en la primera etapa, fue informado en 
 el foro grupal en el segundo cuatrimestre con el detalle de los integrantes del grupo, no nos referimos al nro de orden que tenemos
-actualmente en el grupo y corregirlo a esta altura de la curs# Resumen de Sprint Review 0o ada y el final del cuatrimestre es tener que armar un nuevo foro y 
+actualmente en el grupo y corregirlo a esta altura de la cursada y el final del cuatrimestre es tener que armar un nuevo foro y 
 un repositorio de cero para tener todo bajo el mismo nombre. Se consulto esta situacion en el foro pero no recibimos al dia de la 
 fecha una respuesta clarificando la situacion por parte de la docente. 
 Aclaracion: Nuestro producto es Farmastock sistema de gestion de inventario de medicamentos y la consultora que conformamos 
