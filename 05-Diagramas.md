@@ -36,7 +36,7 @@ CREATE TABLE user_roles (
 
 import mysql.connector
 
-# Conexión a la base de datos
+### Conexión a la base de datos
 conexion = mysql.connector.connect(
     host="localhost",
     user="tu_usuario",
@@ -45,8 +45,7 @@ conexion = mysql.connector.connect(
 )
 
 cursor = conexion.cursor()
-
-# Crear tablas
+### Crear tablas
 cursor.execute("""
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
