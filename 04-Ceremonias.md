@@ -96,11 +96,13 @@ Ninguno.
 
 Nota: Devolución del trabajo de la docente.
 
+
 <br/>
 
 # Resumen de Daily Stand-up - Sprint 1 
 
-Miembro 1: Nicolas Elias Calmucci
+### **Miembro 1:** Nicolas Elias Calmucci 
+
 Qué hizo/planea hacer:
 
 Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
@@ -127,7 +129,8 @@ Bloqueos:
 
 Ningún bloqueo por el momento.
 
-Miembro 2: Juan Ignacio Alonso
+
+### **Miembro 2:** Juan Ignacio Alonso
 Qué hizo/planea hacer:
 
 
@@ -135,15 +138,25 @@ Bloqueos:
 
 Ninguno por ahora
 
-Miembro 3: Cesar Ramiro Ruggieri
+### **Miembro 3:** Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
 
 
 
 Bloqueos: Ninguno
 
-Miembro 4: Ivan Massimino
+### **Miembro 4:** Ivan Massimino
 Qué hizo/planea hacer:
 
 
 Bloqueos: Ninguno.
+
+# Resumen de Sprint Review 1
+
+
+
+# Resumen de Sprint Retrospectiva 1
+
+Nota: Devolución del trabajo de la docente.
+
+<br/>
