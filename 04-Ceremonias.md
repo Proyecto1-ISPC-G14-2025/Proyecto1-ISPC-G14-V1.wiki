@@ -107,6 +107,8 @@ Cargue historias de usuario con la denominacion "US" correspondientes al desarro
 
 Realice asignaciones de US para cada integrante del grupo.
 
+Complete mis accionaciones.
+
 Actualice el documento IEEE 830 del proyecto.
 
 Elimine el Readme.md de la carpeta Backend para dejar el Readme.md de la Organizacion Unico.
