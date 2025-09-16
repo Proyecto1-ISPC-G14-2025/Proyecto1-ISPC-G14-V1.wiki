@@ -3,7 +3,7 @@
 | 🧩 Sección     | 📘 Descripción |
 |---------------|----------------|
 | [Team](./01-Team)        | Descripción del grupo, repositorios, mail actualizados |
-| [Sprint](./02-Sprint0) | Resumen de lo realizado en el Sprint 0 y Sprint 1|
+| [Sprint 0](./02-Sprint0) | Resumen de lo realizado en el Sprint 0|
 | [Documento IEE830](./03-IEE830) | Documento IEE830 |
 | [Ceremonias](./04-Ceremonias) | Registro de Ceremonias del Sprint 0 y Sprint 1|
 | [Diagramas](./05-Diagramas) | Diagramas Varios|
