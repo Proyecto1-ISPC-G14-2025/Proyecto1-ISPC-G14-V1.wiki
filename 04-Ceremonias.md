@@ -107,7 +107,7 @@ Cargue historias de usuario con la denominacion "US" correspondientes al desarro
 
 Realice asignaciones de US para cada integrante del grupo.
 
-Complete mis accionaciones.
+Complete mis asignaciones.
 
 Actualice el documento IEEE 830 del proyecto.
 
@@ -119,6 +119,8 @@ cual tuve que crear la rama nueva "calmuccin" para poder actualizar la misma y t
 Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
 
 Actualice US y TK bajo mi asignacion.
+
+Realice la entrega del Sprint 1 en el foro de seguimiento grupal.
 
 
 Bloqueos:
