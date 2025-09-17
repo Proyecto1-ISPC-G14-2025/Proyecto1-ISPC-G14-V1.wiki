@@ -7,3 +7,4 @@
 | [Documento IEE830](./03-IEE830) | Documento IEE830 |
 | [Ceremonias](./04-Ceremonias) | Registro de Ceremonias del Sprint 0 y Sprint 1|
 | [Diagramas](./05-Diagramas) | Diagramas Varios|
+| [Historias de usuarios](./06-US) | Historias de Usuarios|
