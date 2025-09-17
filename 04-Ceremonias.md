@@ -138,8 +138,30 @@ Ningún bloqueo por el momento.
 ### **Miembro 2:** Juan Ignacio Alonso
 Qué hizo/planea hacer:
 
+* Cargue historias de usuario con la denominacion "US" correspondientes al desarrollo del producto Farmastock.
+
+* Cargue Tk de acuerdo a las "US" correspondientes al desarrollo del producto Farmastock.
+
+* Complete asignaciones.
+
+* Actualice el documento IEEE830.
+
+* Actualice la Wiki
+
+* Elimine README de la carpeta Base de Datos.
+
+* Cree y modifique login.
+
+* Agregue validaciones en JS para el login.
+
+* Realice el Merge general de mi rama local a la rama develop remota.
+
 
 Bloqueos:
+
+* Se me rompió el repositorio.
+
+* Tuve problemas con el CSS para generar la animación de error
 
 Ninguno por ahora
 
