@@ -168,9 +168,35 @@ Bloqueos:
 ### **Miembro 3:** Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
 
+* Clone el repositorio remoto en el local.
 
+* Revise tareas asignadas.
 
-Bloqueos: Ninguno
+* Complete tareas asignadas.
+
+* Pienso actualizar información del archivo "IEEE830".
+
+* Actualice la wiki.
+
+* Hice merge de mi rama personal a la rama Develop.
+
+* Cree las US y TK del proyecto.
+
+* Modifique el Index del Frotend.
+
+* Borre el archivo Readme de la carpeta Frontend.
+
+* Se rompió mi rama personal.
+
+* Cree una nueva rama personal "ruggieri"
+
+* Le agregue la Validación correspondiente al Formulario de Contacto.
+
+Bloqueos:
+
+* Se rompió mi rama personal.
+
+* Conflicto con Readme.md de la carpeta Frontend en el repositorio local al subirlo al remoto.
 
 ### **Miembro 4:** Ivan Massimino
 Qué hizo/planea hacer:
