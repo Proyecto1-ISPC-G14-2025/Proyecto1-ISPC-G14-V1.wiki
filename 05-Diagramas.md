@@ -79,4 +79,4 @@ conexion.close()
 
 ## Network repositorio de Github
 
-<img width="1170" height="694" alt="image" src="https://github.com/user-attachments/assets/d7c6a52d-aa32-4d26-ad02-e78ce8178ea3" />
+<img width="741" height="384" alt="image" src="https://github.com/user-attachments/assets/bfbad082-0a76-405e-88a2-6ca86c0f0364" />
