@@ -201,8 +201,23 @@ Bloqueos:
 ### **Miembro 4:** Ivan Massimino
 Qué hizo/planea hacer:
 
+* Clone el repositorio remoto en el local.
 
-Bloqueos: Ninguno.
+* Revise tareas asignadas.
+
+* Complete tareas asignadas.
+
+* Pienso actualizar información del archivo "IEEE830".
+
+* Actualice la wiki.
+
+* Hice merge de mi rama personal a la rama Develop.
+
+* Cree las US y TK del proyecto.
+
+Bloqueos: 
+
+* Conflicto al realizar un merge de mi rama local a la rama remota.
 
 # Resumen de Sprint Review 1
 
