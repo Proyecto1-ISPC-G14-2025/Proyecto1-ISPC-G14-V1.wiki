@@ -163,7 +163,7 @@ Bloqueos:
 
 * Tuve problemas con el CSS para generar la animación de error
 
-Ninguno por ahora
+
 
 ### **Miembro 3:** Cesar Ramiro Ruggieri
 Qué hizo/planea hacer:
