@@ -77,6 +77,4 @@ conexion.commit()
 cursor.close()
 conexion.close()
 
-## Network repositorio de Github
 
-<img width="741" height="384" alt="image" src="https://github.com/user-attachments/assets/bfbad082-0a76-405e-88a2-6ca86c0f0364" />
