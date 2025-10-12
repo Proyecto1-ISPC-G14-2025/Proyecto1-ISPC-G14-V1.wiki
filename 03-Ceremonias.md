@@ -241,8 +241,6 @@ Nota: Devolución del trabajo de la docente.
 
 # Resumen de Daily Stand-up - Sprint 2 
 
-**Resumen de Daily Stand-up - Sprint 2**
-
 **Miembro 1: Nicolas Elias Calmucci**
 
 Qué hizo/planea hacer:
