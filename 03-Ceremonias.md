@@ -239,4 +239,71 @@ con el grupo es Grupo 14 Sistemas de Gestion de de Inventarios medicos.
 
 Nota: Devolución del trabajo de la docente.
 
+# Resumen de Daily Stand-up - Sprint 2 
+
+**Resumen de Daily Stand-up - Sprint 2**
+
+**Miembro 1: Nicolas Elias Calmucci**
+
+Qué hizo/planea hacer:
+
+Organice y cargue Epicas, Features, US y Tk para el proyecto completo por cada Sprint por que se pidio una nueva organizacion del Kanban.
+
+Realice asignaciones de US para cada integrante del grupo.
+
+Complete mis asignaciones.
+
+Actualice el documento IEEE 830 del proyecto.
+
+Desarrollo el codigo del aplicativo por consola para el modulo de Fullstack.CRUD de producto.
+
+Hice el merge general de toda la rama develop con main resolviendo los conflictos de actualizacion de las mismas.
+
+Actualice DER, Diagrama de Clases, Modelo Relacional y Casos de uso.
+
+Subi mis cambios a la rama develop y realice el merge final de todo el proyecto.
+
+Realice la entrega del Sprint 2 en el foro de seguimiento grupal.
+
+Bloqueos:
+
+Ningún bloqueo por el momento.
+
+**Miembro 2: Juan Ignacio Alonso**
+Qué hizo/planea hacer:
+
+
+
+Bloqueos:
+
+
+
+
+**Miembro 3: Cesar Ramiro Ruggieri**
+
+Qué hizo/planea hacer:
+
+
+
+Bloqueos:
+
+
+
+
+
+**Miembro 4: Miembro 4: Juan Daniel Opazo**
+
+Qué hizo/planea hacer:
+
+
+Bloqueos:
+
+
+
+**Resumen de Sprint Review 2**
+
+
+**Resumen de Sprint Retrospectiva 2**
+Nota: Devolución del trabajo de la docente.
+
 <br/>
