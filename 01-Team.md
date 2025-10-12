@@ -9,9 +9,9 @@
 * Nicolas Elias Calmucci - Usuario Github: Eleven1433 / Scrum master - Desarrollador
 * Juan Ignacio Alonso - Usuario Github: juanignacioalonso - Desarrollador
 * Cesar Ramiro Ruggieri - Usuario Github: subrami22 - Desarrollador
-* Juan Daniel Opazo - Usuario Github: Juance- Desarrollador  (Participa solo de Sprint 2 de Proyecto Integrador)
+* **Juan Daniel Opazo - Usuario Github: Juance- Desarrollador  (Participa solo de Sprint 2 de Proyecto Integrador)**
 
-Dejo la cursada * Ivan Massimino - Usuario Github: IvanMass99 - Desarrollador
+##  Dejo la cursada * Ivan Massimino - Usuario Github: IvanMass99 - Desarrollador
 
 
 # Link organizacion y repositorio segundo cuatrimestre
