@@ -35,3 +35,33 @@ Estas tareas se asignaron en función de la experiencia previa de cada miembro y
 1. Registro de ceremonias
 1. Realizacion de video grupal para Sprint 0
 
+## Planificación Inicial - Sprint 1 (16/09)
+
+En la reunión de Sprint Planning para el Sprint 1, el equipo se reunió el primer día para organizar y planificar las tareas siguiendo las consignas del Proyecto Integrador I del Módulo Full Stack. El objetivo principal fue establecer una estructura clara para el sitio web y definir los contenidos que cada integrante deberá desarrollar y documentar durante el sprint.
+
+**Participación y Organización**
+Todos los miembros del equipo confirmaron estar correctamente integrados y públicos en la organización de GitHub, y como colaboradores en el repositorio correspondiente. Esto garantiza la transparencia y el correcto seguimiento de la colaboración en el proyecto.
+
+**Registro en la Wiki**
+Se acordó que la Wiki del repositorio debe estar actualizada con los registros escritos de todas las ceremonias Scrum: Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective. Cada integrante tiene la responsabilidad de documentar su participación y las novedades en la Wiki, manteniendo la información actualizada y accesible para todo el equipo.
+
+**Asignación de Tareas**
+El Product Backlog fue revisado y se asignaron ISSUES específicas a cada integrante utilizando Milestones y nomenclaturas claras, facilitando el seguimiento de la evolución del proyecto. Cada tarea está asociada a un objetivo claro y medible dentro del sprint.
+
+**Historias de Usuario**
+Se realizó la copia y completado de la plantilla oficial de Historias de Usuario segun las especificaciones y necesidades del proyecto. 
+El enlace a este documento fue agregado en la Wiki para consulta y actualización conjunta.
+
+**Uso de Kanban**
+Se implementó un tablero Kanban con las columnas: Product Backlog, ToDo, In Process y Finished. Esto permite visualizar el estado de cada tarea y mantener la coordinación del equipo durante el sprint.
+
+**Documentación Técnica**
+Se reforzó el compromiso de mantener actualizadas las versiones de la documentación técnica en el repositorio, incluyendo: IEEE 830, Diagrama de Clases, Diagrama Entidad-Relación (Esquema Conceptual) y Modelo Relacional (Esquema Lógico). Esto asegurará la coherencia entre el desarrollo y el análisis del proyecto.
+
+**Flujo de Trabajo en GitHub**
+Cada integrante debe realizar commits respetando el esquema de ramas establecido: main para producción, develop para desarrollo colaborativo y feature para tareas específicas. Se utilizarán Pull Requests para la revisión y fusión de cambios, garantizando la calidad y la integración segura del código.
+
+**Entrega**
+La entrega efectiva de los avances y trabajo finalizados se realizará en la rama main, asegurando que el código consolidado esté listo para evaluación y despliegue.
+
+
