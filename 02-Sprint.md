@@ -23,18 +23,6 @@ Las tareas iniciales se distribuyeron de la siguiente manera:
 Estas tareas se asignaron en función de la experiencia previa de cada miembro y la disponibilidad durante los primeros días del Sprint 0.
 
 
-## Sprint 0 Archivos trabajados
-
-1. Formulario de formación de grupo de trabajo
-1. Github creación de repositorio de trabajo.
-1. Definición de la idea del proyecto a realizar en Readme.md
-1. Armado de proyecto Kanban
-1. Creacion de TK (historias de usuarios grupales e individuales).
-1. Asignación de TK 
-1. Creacion de estructura de Wiki
-1. Registro de ceremonias
-1. Realizacion de video grupal para Sprint 0
-
 ## Planificación Inicial - Sprint 1
 
 En la reunión de Sprint Planning para el Sprint 1, el equipo se reunió el primer día para organizar y planificar las tareas siguiendo las consignas del Proyecto Integrador I del Módulo Full Stack. El objetivo principal fue establecer una estructura clara para el sitio web y definir los contenidos que cada integrante deberá desarrollar y documentar durante el sprint.
