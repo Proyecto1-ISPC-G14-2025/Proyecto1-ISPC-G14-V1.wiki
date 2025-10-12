@@ -241,7 +241,7 @@ Nota: Devolución del trabajo de la docente.
 
 # Resumen de Daily Stand-up - Sprint 2 
 
-**Miembro 1: Nicolas Elias Calmucci**
+### **Miembro 1:** Nicolas Elias Calmucci 
 
 Qué hizo/planea hacer:
 
@@ -267,7 +267,7 @@ Bloqueos:
 
 Ningún bloqueo por el momento.
 
-**Miembro 2: Juan Ignacio Alonso**
+### **Miembro 2:** Juan Ignacio Alonso
 Qué hizo/planea hacer:
 
 
@@ -277,7 +277,7 @@ Bloqueos:
 
 
 
-**Miembro 3: Cesar Ramiro Ruggieri**
+### **Miembro 3:** Cesar Ramiro Ruggieri
 
 Qué hizo/planea hacer:
 
@@ -288,8 +288,8 @@ Bloqueos:
 
 
 
+### **Miembro 4:** Juan Daniel Opazo
 
-**Miembro 4: Miembro 4: Juan Daniel Opazo**
 
 Qué hizo/planea hacer:
 
