@@ -297,9 +297,8 @@ Qué hizo/planea hacer:
 Bloqueos:
 
 
-
 **Resumen de Sprint Review 2**
-
+[Video Grupal de Sprint]()
 
 **Resumen de Sprint Retrospectiva 2**
 Nota: Devolución del trabajo de la docente.
