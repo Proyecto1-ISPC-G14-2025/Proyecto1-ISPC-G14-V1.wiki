@@ -35,7 +35,7 @@ Estas tareas se asignaron en función de la experiencia previa de cada miembro y
 1. Registro de ceremonias
 1. Realizacion de video grupal para Sprint 0
 
-## Planificación Inicial - Sprint 1 (16/09)
+## Planificación Inicial - Sprint 1
 
 En la reunión de Sprint Planning para el Sprint 1, el equipo se reunió el primer día para organizar y planificar las tareas siguiendo las consignas del Proyecto Integrador I del Módulo Full Stack. El objetivo principal fue establecer una estructura clara para el sitio web y definir los contenidos que cada integrante deberá desarrollar y documentar durante el sprint.
 
@@ -64,4 +64,41 @@ Cada integrante debe realizar commits respetando el esquema de ramas establecido
 **Entrega**
 La entrega efectiva de los avances y trabajo finalizados se realizará en la rama main, asegurando que el código consolidado esté listo para evaluación y despliegue.
 
+## Planificación Inicial - Sprint 2
+
+La reunión de Sprint Planning para el Sprint 2 se llevó a cabo con la participación de todos los integrantes del equipo, orientada a definir y coordinar las tareas finales para culminar el proyecto junto al módulo Full Stack.
+
+**Acuerdos y Organización**
+Se acordó que la Wiki debe mantenerse actualizada con registros claros de la participación de cada integrante en todas las ceremonias Scrum, detallando:
+
+**Planning:** Registro escrito de todos los acuerdos y distribución de tareas para este Sprint 2.
+
+**Daily:** Registro diario de novedades y avances reportados por cada miembro.
+
+**Review:** Subir un video demo breve (máximo 5 minutos) dirigido a un potencial cliente, mostrando las funcionalidades logradas sin entrar en detalles técnicos.
+
+**Retrospective:** Registro escrito de la autoevaluación efectuada sobre el trabajo y colaboración del equipo.
+
+**Documentación:** Enlaces a documentos con las versiones más recientes del IEEE 830, diagramas y otros materiales técnicos.
+
+**Gestión de Historias de Usuario y Tareas Técnicas**
+Se usará la plantilla oficial para identificar y organizar las Historias de Usuario, diferenciando Épicas y tareas técnicas (TK) vinculadas. Se aplicarán las metodologías INVEST y SMART para la validación de las tareas, garantizando alineación con el estándar IEEE 830 y la planificación general.
+
+**ISSUES y Milestones**
+Cada integrante tendrá asignadas ISSUES específicas mediante Milestones en GitHub. Las ISSUES principales serán las Historias de Usuario, dentro de las cuales se relacionarán las tareas técnicas como sub-issues o checklists, utilizando la función de Linked Issues para mantener trazabilidad y coherencia.
+
+**Uso de Kanban**
+Se mantendrá activo un tablero Kanban dividido en Product Backlog, ToDo, In Process y Finished, para visualizar y gestionar el flujo de trabajo de manera ordenada y efectiva.
+
+**Flujo de Trabajo en GitHub**
+Cada integrante deberá realizar sus commits respetando la estrategia de ramas establecida:
+
+**main para producción y entregas finales.**
+
+**develop para desarrollo colaborativo e integración.**
+
+Se empleará el estándar Conventional Commits para mensajes claros, y todos los cambios serán ingresados mediante Pull Requests para revisión y control de calidad.
+
+**Actualización de Perfiles**
+Además, se acordó que todos actualizarán sus perfiles personales de GitHub, incorporando foto de perfil y destacando las habilidades y conocimientos adquiridos durante la cursada, mostrando profesionalismo y compromiso.
 
