@@ -303,6 +303,32 @@ Bloqueos:
 
 # Resumen de Sprint Retrospectiva 2
 
-Nota: Devolución del trabajo de la docente.
+Miembro 4: Juan Daniel Opazo
+Qué hizo/planea hacer:
+
+Clone el repositorio remoto en el local.
+
+Actividades de completar de proyecto integrador 1 final
+
+Revise tareas asignadas.
+
+Complete tareas asignadas.
+
+Pienso actualizar información del archivo "IEEE830".
+
+Actualice la wiki.
+
+Hice merge de mi rama personal a la rama Develop.
+
+Cree las US y TK del proyecto.
+
+Bloqueos:
+Ninguno
+
+Repositorio:
+
+Subir archivos al repositorio para dejar registro del commit, desde rama personal con merge a develop para finalmente el scrum puede hacer merge desde develop a main para cerrar el proyecto
+
+Nota: Devolución del trabajo de la docente
 
 <br/>
