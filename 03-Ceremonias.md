@@ -308,20 +308,6 @@ Bloqueos:
 
 Qué hizo/planea hacer:
 
-
-Bloqueos:
-
-# Resumen de Sprint Review 02
-
-* [Video Grupal de Sprint]()
-* _**Novedades:**_ Abandono la cursada Ivan Massimino, tuvimos que reorganizar todo lo que tenia asignado dos dias antes de cerrar el sprint 2. Tuvimos un ingreso nuevo por parte de Juan Daniel Opazo a quien debimos poner al dia del proyecto y sus asignaciones. 
-
-# Resumen de Sprint Retrospectiva 2
-
-
-Miembro 4: Juan Daniel Opazo
-Qué hizo/planea hacer:
-
 Clone el repositorio remoto en el local.
 
 Actividades de completar de proyecto integrador 1 final
@@ -344,6 +330,14 @@ Ninguno
 Repositorio:
 
 Subir archivos al repositorio para dejar registro del commit, desde rama personal con merge a develop para finalmente el scrum puede hacer merge desde develop a main para cerrar el proyecto
+
+# Resumen de Sprint Review 02
+
+* [Video Grupal de Sprint]()
+* _**Novedades:**_ Abandono la cursada Ivan Massimino, tuvimos que reorganizar todo lo que tenia asignado dos dias antes de cerrar el sprint 2. Tuvimos un ingreso nuevo por parte de Juan Daniel Opazo a quien debimos poner al dia del proyecto y sus asignaciones. 
+
+# Resumen de Sprint Retrospectiva 2
+
 
 Nota: Devolución del trabajo de la docente
 
