@@ -267,12 +267,27 @@ Bloqueos:
 
 Ningún bloqueo por el momento.
 
-### **Miembro 2:** Juan Ignacio Alonso
+### ** Miembro 2: **  Juan Ignacio Alonso
 Qué hizo/planea hacer:
 
+Cargue historias de usuario nuevamente porque estaban mal organizadas desde el sprint 0 hasta el actual.
+Cargue Tk de acuerdo a las "US" correspondientes al desarrollo del producto Farmastock.
 
+Complete asignaciones.
+
+Actualice el documento IEEE830.
+
+Actualice la Wiki
+
+Cree y modifique la sección login del sitio front end.
+
+Agregue validaciones en JS para el login.
+
+Realice el Merge general de mi rama local a la rama develop remota.
 
 Bloqueos:
+
+Corrección del efecto de error en login después de validaciones 
 
 
 
@@ -302,28 +317,6 @@ Bloqueos:
 * _**Novedades:**_ Abandono la cursada Ivan Massimino, tuvimos que reorganizar todo lo que tenia asignado dos dias antes de cerrar el sprint 2. Tuvimos un ingreso nuevo por parte de Juan Daniel Opazo a quien debimos poner al dia del proyecto y sus asignaciones. 
 
 # Resumen de Sprint Retrospectiva 2
-
-Miembro 2: Juan Ignacio Alonso
-Qué hizo/planea hacer:
-
-Cargue historias de usuario nuevamente porque estaban mal organizadas desde el sprint 0 hasta el actual.
-Cargue Tk de acuerdo a las "US" correspondientes al desarrollo del producto Farmastock.
-
-Complete asignaciones.
-
-Actualice el documento IEEE830.
-
-Actualice la Wiki
-
-Cree y modifique la sección login del sitio front end.
-
-Agregue validaciones en JS para el login.
-
-Realice el Merge general de mi rama local a la rama develop remota.
-
-Bloqueos:
-
-Corrección del efecto de error en login después de validaciones 
 
 
 Miembro 4: Juan Daniel Opazo
