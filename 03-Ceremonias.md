@@ -296,9 +296,27 @@ Corrección del efecto de error en login después de validaciones
 
 Qué hizo/planea hacer:
 
+Clone el repositorio remoto en el local.
 
+Revise tareas asignadas.
+
+Complete tareas asignadas.
+
+Pienso actualizar información del archivo "IEEE830".
+
+Actualice la wiki.
+
+Hice merge de mi rama personal a la rama Develop.
+
+Cree las US y TK del proyecto.
+Agregue la galería de productos de 4 elementos con simulación de compra para un posible desarrollo de un carro de compras con plataforma de pago.
+Realice la edición y guión del Video para el Sprint 2.
 
 Bloqueos:
+Si hubo bloqueo escribir cuales.
+
+Ninguno.
+Agregar link del video grupal para el sprint en sección de la pagina Ceremonias de la Wiki
 
 
 
@@ -309,8 +327,6 @@ Bloqueos:
 Qué hizo/planea hacer:
 
 Clone el repositorio remoto en el local.
-
-Actividades de completar de proyecto integrador 1 final
 
 Revise tareas asignadas.
 
