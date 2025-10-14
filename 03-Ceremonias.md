@@ -349,7 +349,7 @@ Subir archivos al repositorio para dejar registro del commit, desde rama persona
 
 # Resumen de Sprint Review 02
 
-* [Video Grupal de Sprint]()
+* [Video Grupal de Sprint](https://drive.google.com/file/d/1JnJ-p4HJMm-QPrakRi-hw6n9Ow0dPZKq/view?usp=sharing)
 * _**Novedades:**_ Abandono la cursada Ivan Massimino, tuvimos que reorganizar todo lo que tenia asignado dos dias antes de cerrar el sprint 2. Tuvimos un ingreso nuevo por parte de Juan Daniel Opazo a quien debimos poner al dia del proyecto y sus asignaciones. 
 
 # Resumen de Sprint Retrospectiva 2
